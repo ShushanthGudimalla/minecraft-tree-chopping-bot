@@ -1,0 +1,31 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Local capture output and generated datasets
+minecraft_screenshots/
+shuffled_screenshots/
+MinecraftDATA
+data/*
+!data/.gitkeep
+
+# Local trained model artifacts can get large quickly
+models/*
+!models/.gitkeep
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Logs and OS noise
+*.log
+.DS_Store
+Thumbs.db
