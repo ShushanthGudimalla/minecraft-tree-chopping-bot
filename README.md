@@ -1,7 +1,7 @@
 # Minecraft Tree Chopping Bot
 
-Unfinished Minecraft automation project for experimenting with screenshot
-collection, dataset preparation, and eventually a computer-vision-assisted tree
+Minecraft automation project for experimenting with screenshot
+collection, dataset preparation, and a computer-vision-assisted tree
 chopping bot.
 
 The current repo is intentionally scoped as a prototype. It does not yet detect
